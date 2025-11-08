@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Karya | Kreasi Mahasiswa Multimedia</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-title {
+            font-size: 26px;
+            color: #f8df57;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .gallery-desc {
+            margin-bottom: 25px;
+            font-size: 18px;
+            text-align: center;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .gallery-item {
+            background: #1b263b;
+            padding: 8px;
+            border-radius: 8px;
+            transition: .3s;
+            text-align: center;
+        }
+        .gallery-item:hover {
+            transform: scale(1.05);
+            background: #415a77;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .gallery-item p {
+            margin-top: 8px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Galeri Karya Mahasiswa</h1>
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="galeri.html" class="active">Galeri</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2 class="gallery-title">Showcase Kreativitas!</h2>
+    <p class="gallery-desc">Berbagai karya terbaik yang dibuat oleh mahasiswa multimedia</p>
+
+    <div class="gallery">
+
+        <!-- Poster -->
+        <div class="gallery-item">
+            <img src="img/gambar dukasi.jpg" alt="Poster Edukasi">
+            <p>Poster Edukasi — Andi</p>
+        </div>
+
+        <!-- Fotografi -->
+        <div class="gallery-item">
+            <img src="img/street fotografi.jpg" alt="Street Photography">
+            <p>Street Photography — Maya</p>
+        </div>
+
+        <!-- 3D Character -->
+        <div class="gallery-item">
+            <img src="img/3d karakter.jpg" alt="3D Animation">
+            <p>3D Character — Rizal</p>
+        </div>
+
+        <!-- Film Pendek -->
+        <div class="gallery-item">
+            <img src="img/film pendek.jpg" alt="Film Pendek">
+            <p>Film Pendek — Dina</p>
+        </div>
+
+        <!-- Motion Graphic -->
+        <div class="gallery-item">
+            <img src="img/motion grafis.webp" alt="Motion Graphic">
+            <p>Motion Graphic — Satria</p>
+        </div>
+
+        <!-- UI/UX Design -->
+        <div class="gallery-item">
+            <img src="img/OIP.jpg" alt="UI UX">
+            <p>UI/UX App Design — Lita</p>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2024 Kreasi Mahasiswa Multimedia - Semua Hak Dilindungi
+</footer>
+
+</body>
+</html>

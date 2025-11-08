@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Kreasi Mahasiswa Multimedia</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .login-container {
+            width: 350px;
+            margin: 100px auto;
+            background: #1b263b;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .login-container h2 {
+            margin-bottom: 20px;
+        }
+        .login-container input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: none;
+        }
+        .btn-login {
+            background: #f8df57;
+            color: #000;
+            font-weight: bold;
+            cursor: pointer;
+            transition: .3s;
+        }
+        .btn-login:hover {
+            background: #ffd000;
+            transform: scale(1.05);
+        }
+        .login-container p {
+            margin-top: 10px;
+        }
+        a {
+            color: #f8df57;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kreasi Mahasiswa Multimedia</h1>
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="kontak.html">Kontak</a>
+        <a href="login.html" class="login-btn">Login</a>
+    </nav>
+</header>
+
+<div class="login-container">
+    <h2>Login Mahasiswa</h2>
+
+    <form action="#" method="POST">
+        <input type="text" placeholder="Username" required>
+        <input type="password" placeholder="Password" required>
+        <input type="submit" value="Masuk" class="btn-login">
+    </form>
+
+    <p>Belum punya akun? <a href="#">Daftar</a></p>
+</div>
+
+<footer>
+    © 2024 Kreasi Mahasiswa Multimedia - Semua Hak Dilindungi
+</footer>
+
+</body>
+</html>

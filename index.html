@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kreasi Mahasiswa Multimedia</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+    nav .login-btn {
+        background: #f8df57;
+        color: #000;
+        padding: 5px 12px;
+        margin-left: 10px;
+        border-radius: 6px;
+        font-weight: bold;
+        transition: .3s;
+    }
+    nav .login-btn:hover {
+        background: #ffd000;
+        transform: scale(1.05);
+    }
+
+        .hero {
+            width: 100%;
+            height: 350px;
+            background: url('https://via.placeholder.com/1200x350?text=Kreasi+Mahasiswa+Multimedia') center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-shadow: 2px 2px 6px #000;
+        }
+        .hero h2 {
+            font-size: 40px;
+            font-weight: bold;
+        }
+        .about {
+            background: #0d1b2a;
+            padding: 40px 0;
+        }
+        .about p {
+            width: 70%;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .feature-box {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            width: 85%;
+            margin: 40px auto;
+            gap: 25px;
+        }
+        .feature {
+            background: #1b263b;
+            padding: 20px;
+            border-radius: 10px;
+            transition: .3s;
+        }
+        .feature:hover {
+            background: #415a77;
+            transform: translateY(-5px);
+        }
+        .feature h3 {
+            margin-bottom: 10px;
+            color: #f8df57;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kreasi Mahasiswa Multimedia</h1>
+<nav>
+    <a href="index.html" class="active">Beranda</a>
+    <a href="galeri.html">Galeri</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="login.html" class="login-btn">Login</a>
+</nav>
+
+</header>
+
+<!-- Bagian Hero Banner -->
+<div class="hero">
+    <h2>Show Your Creativity!</h2>
+</div>
+
+<!-- Tentang Website -->
+<section class="about">
+    <div class="container">
+        <h2>Selamat Datang!</h2>
+        <p>
+            Website ini merupakan wadah untuk mempublikasikan karya terbaik mahasiswa di bidang desain grafis, animasi, fotografi, dan multimedia lainnya. Mari tunjukkan bakatmu dan jadilah bagian dari komunitas kreatif mahasiswa!
+        </p>
+    </div>
+</section>
+
+<!-- Fitur Utama -->
+<section>
+    <div class="container">
+        <h2>Apa yang Bisa Kamu Temukan?</h2>
+
+        <div class="feature-box">
+            <div class="feature">
+                <h3>⚡ Desain Grafis</h3>
+                <p>Karya visual seperti poster, ilustrasi, dan UI/UX desain.</p>
+            </div>
+            <div class="feature">
+                <h3>🎬 Film & Animasi</h3>
+                <p>Kumpulan video kreatif, motion graphic hingga 3D animation.</p>
+            </div>
+            <div class="feature">
+                <h3>📸 Fotografi</h3>
+                <p>Beragam foto bertema budaya, alam, hingga modeling.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2024 Kreasi Mahasiswa Multimedia - Semua Hak Dilindungi
+</footer>
+
+</body>
+</html>

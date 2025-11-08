@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Kontak Kami</h1>
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Hubungi Kami</h2>
+    <form onsubmit="kirimPesan(event)">
+        <input type="text" id="nama" placeholder="Nama Anda" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="pesan" placeholder="Pesan Anda" rows="4" required></textarea>
+        <button type="submit">Kirim</button>
+    </form>
+    <p id="hasil"></p>
+</div>
+
+<footer>
+    © 2024 Kreasi Mahasiswa Multimedia
+</footer>
+
+<script>
+function kirimPesan(e){
+    e.preventDefault();
+    document.getElementById("hasil").innerHTML = 
+        "Terima kasih! Pesan Anda telah dikirim ✅";
+}
+</script>
+
+</body>
+</html>
